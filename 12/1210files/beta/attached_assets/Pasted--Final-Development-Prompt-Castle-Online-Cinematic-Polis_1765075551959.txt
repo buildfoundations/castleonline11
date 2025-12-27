@@ -1,0 +1,71 @@
+💻 Final Development Prompt: Castle Online - Cinematic Polish & Fixes
+This prompt details the requirements for the final, professional UI/UX, covering essential bug fixes, the complete round-table aesthetic, and advanced visual design for all card elements.
+
+1. 🃏 Enhanced Card Rendering (Realism & Polish)
+Task: Design and implement card visuals that are tactile, realistic, and cohesive with the dark, premium aesthetic.
+
+Depth and Elevation (CSS): Apply layered box-shadow properties to all .card elements to give them a significant 3D lift and thickness off the table surface, moving away from a flat design.
+
+Surface Texture: Use subtle CSS gradients (linear-gradient) on the face-up cards to simulate lighting and texture on the card stock, making the center appear slightly brighter.
+
+Refined Shape: Increase the border-radius on all cards to ensure smooth, professional, and slightly tactile rounded corners.
+
+Back-of-Card Design: The face-down card back must use a richer color (e.g., deep royal blue or emerald) and incorporate a subtle pattern or watermark (via background-image or composite shadows) for visual interest, replacing the current solid flat blue.
+
+2. 🐞 Critical Bug Fix: Card Flickering
+Task: Implement frontend logic to eliminate the visual flickering that occurs when selecting or interacting with cards.
+
+Granular DOM Updates (JavaScript): The card selection process must only update the CSS class of the specific card element being selected (e.g., toggling .selected). It must not re-render the entire player hand container from scratch, as this is the primary cause of the flicker.
+
+CSS Transition Optimization: Verify all .card elements use the following properties to ensure smooth, non-flickering, hardware-accelerated rendering:
+
+CSS
+
+.card {
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+    will-change: transform; /* Critical for performance */
+}
+3. 🎲 Core UI Redesign: The Immersive Round Table
+Task: Transform the main game interface into a professional, structured round-table layout.
+
+Table Structure (CSS/HTML):
+
+Center a large, rounded/oval container as the main Game Table. Apply a deep felt texture (e.g., dark hunter green or navy blue) and use a subtle box-shadow or inner-shadow to give the table visual depth.
+
+Eliminate all large, rectangular, static background boxes and thick separator lines that currently divide the UI. All elements must sit naturally on the table texture.
+
+Player Positioning:
+
+Your Position: Position the player's Hand and Piles at the absolute bottom-center edge.
+
+Opponent Positions: Place opponent indicators as compact boxes around the table's perimeter (top-center, top-left, top-right) to simulate seating positions.
+
+4. ✨ Dynamic Hand Animation & Feedback
+Task: Implement the visually appealing hand interaction and clear move staging.
+
+Grouped/Unravel Animation:
+
+Grouped State (Default): The player's hand cards must be tightly stacked/grouped when inactive.
+
+Unravel State: On hover or focus, the cards must smoothly and rapidly fan out into a clear, slightly curved line (to align with the round table edge). Use CSS transition on transform: translateX() for a cinematic reveal.
+
+Player Piles: Group the Face-Down (3) and Face-Up (3) piles into a compact, un-boxed vertical stack next to the hand, using clear text labels.
+
+Selection Staging: When card(s) are selected, they must visually lift out of the main hand and move into a distinct, horizontal staging area just above the hand before the "Play" button is available.
+
+Visual Feedback: Apply a consistent, vibrant glow or border (e.g., green or cyan) to all staged cards.
+
+5. 🎯 Central Game Zone & Action Logic
+Task: Focus attention on the current game state and active player.
+
+Central Piles: The Discard Pile and Draw Pile (Deck) must be placed in the absolute center of the round table. The discard pile's top card should be slightly enlarged.
+
+Turn Indicator: The active player's indicator box must have a strong, pulsing, bright green glow or ring to signal whose turn it is, eliminating the need for floating "___'s Turn" text.
+
+Action Button Logic: The "Play Selected Cards" button must be rendered in high-contrast Bright Green and fully active only when a valid move is staged. It must be grayed out and disabled otherwise.
+
+Special Card FX:
+
+Power Card 7: When played, the card must flash, and a subtle ripple effect must radiate outwards from the discard pile.
+
+Pile Clear (10 / Four of a Kind): The discard pile must animate to clear dramatically (e.g., cards gather, shrink, and vanish in a swift, particle-like effect).

@@ -1,0 +1,16 @@
+[build]
+  command = "echo 'Frontend ready for deployment'"
+  publish = "frontend"
+
+[[redirects]]
+  from = "/ws"
+  to = "/.netlify/functions/ws"
+  status = 200
+
+[dev]
+  command = "node backend/server.js"
+  port = 5000
+
+[context.production]
+  command = "echo 'Frontend ready'"
+  publish = "frontend"

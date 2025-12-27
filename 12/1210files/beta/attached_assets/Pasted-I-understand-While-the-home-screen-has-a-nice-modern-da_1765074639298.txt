@@ -1,0 +1,62 @@
+I understand. While the home screen has a nice, modern dark aesthetic, the main game table UI (the second image) feels a little cluttered, flat, and doesn't clearly separate the game components.
+
+Let's refine the UI/UX based on the current look to make it much more polished, intuitive, and visually engaging.
+
+Here is an enhanced UI/UX plan, organized by section, to guide your CSS and frontend development:
+
+✨ Enhanced UI/UX Plan for "Castle Online" Game Table
+1. The Game Table (Central Area)
+The main goal here is to give the play area a professional, defined look with clear, interactive elements.
+
+Table Material: Apply a subtle deep emerald felt texture or a radial gradient that is slightly brighter in the center to suggest depth, replacing the flat dark blue/green box.
+
+Central Elements Re-Layout:
+
+Deck: Keep the deck card stack prominent. Show the card count clearly (e.g., Deck: 28) next to it or on it. Give the card stack a gentle 3D perspective (using transform: rotateX or a box shadow) to look like a physical stack.
+
+Discard Pile: Move the "Empty" card area slightly below the deck. When a card is played, it should snap to this central spot. Use a soft inner shadow on this play area to make it look recessed.
+
+Action Buttons:
+
+The "Play Selected Cards" and "Pick Up Pile" buttons should be grouped closely and moved slightly closer to the center.
+
+Dynamic State: Use color: "Play Selected Cards" should be bright green and fully opaque only when a valid move is selected. Otherwise, it should be grayed out and slightly transparent. "Pick Up Pile" could be a contrasting color, like a soft amber, or remain dark until it's the only valid option.
+
+2. The Player's Zone (Bottom)
+This is the most critical area for interaction—it needs to be clean and responsive.
+
+Hand Layout: Instead of a long, straight line, display the player's hand fanned out slightly or in two rows if the hand gets very large (e.g., more than 10 cards). This improves visibility and reduces horizontal scrolling.
+
+Hover Interaction: Cards should scale up slightly (transform: scale(1.1)) and have a prominent glow/box-shadow on hover to confirm they are clickable.
+
+Card Selection Feedback:
+
+When a card is selected, apply a distinct visual marker, like a pulsing bright green border or a small checkmark icon overlaid on the card.
+
+"Select All Cards With This Value" button: This is a great feature. Clicking it should trigger the selection state on all matching cards immediately and move the selected cards into a small staging area just above the hand before the final "Play" button is hit.
+
+Face-Up / Face-Down Piles:
+
+Group the "Face-Down (3)" and "Face-Up (3)" piles visually separate from the hand, perhaps in a compact stack format (like a little 'shelf' above the hand).
+
+Use a subtle divider line or margin to separate the face-up and face-down piles from the active "Your Hand" area.
+
+3. Opponent/Turn Indicator
+The top-center "aaa's Turn" box (Player Indicator) needs refinement.
+
+Sleek Player Box: Use a very compact design.
+
+Avatar: Keep the circle avatar/icon.
+
+Card Breakdown: The current H:3 U:3 D:3 is good, but make it visually clearer. Use small icons for Hand (🖐️), Face-Up (⬆️), and Face-Down (⬇️) instead of just letters.
+
+Turn Status: The text aaa's Turn is clear, but use a strong visual cue: give the entire player box a prominent, glowing border (e.g., bright green) when it is that player's turn.
+
+Opponent Placement: When you add other players, position their boxes compactly along the top corners and sides of the table, showing only their name, avatar, and total remaining card count.
+
+4. Advanced Visual Effects (Special Card Emphasis)
+To make the game exciting, highlight the powerful cards:
+
+Power Card 7: When a 7 is played, the played card should flash purple or blue, and a subtle ripple effect should expand outwards from the discard pile, communicating that the flow has been reversed/modified.
+
+Pile Clearing (10 / Four of a Kind): Instead of the pile just disappearing, animate it. The cards in the discard pile should briefly gather into a small stack and then quickly vanish or shoot off-screen with a quick animation effect, leaving the area completely empty for the next play.

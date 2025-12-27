@@ -1,0 +1,51 @@
+Card Visibility Fixes:
+
+Fix the Display of Cards:
+
+The gray box covering the cards indicates there might be a CSS styling issue or an element positioning problem.
+
+Ensure proper z-index layering for cards to ensure they are visible on top of other UI elements.
+
+Make sure that the cards are not being clipped or hidden behind any other elements (e.g., buttons or background images).
+
+Adjust the size of the cards so they are appropriately visible (e.g., not too large or small) and are clearly distinguishable in the game layout.
+
+Make Cards Visible and Selectable:
+
+When the 3 top cards are dealt (the face-up cards), they need to be fully visible and easily selectable.
+
+Ensure that the cards are laid out clearly with enough spacing between them so players can select and drag them without overlap.
+
+Adjust the layout of the cards (especially the ones in the bottom pile and the top cards) to ensure adequate spacing between the cards for better selection.
+
+Selecting the 3 Top Cards (Face-Up Cards):
+
+Enable Card Selection:
+
+Ensure that the top cards (face-up cards) can be selected by the player. This issue may be due to the clicking or dragging mechanism not being set up properly.
+
+Use JavaScript event listeners to track clicks or drags on the face-up cards, and make sure that the cards are interactive.
+
+Highlight or outline the selected cards so players can clearly see which cards they’ve chosen.
+
+Allow Selection of 3 Cards:
+
+Once the cards are visible and selectable, ensure that players can choose exactly 3 cards from the 6 visible cards.
+
+Use a selection mechanic (e.g., clicking or dragging) to add the selected cards to the bottom pile. This can be done by highlighting selected cards and allowing the player to confirm the selection.
+
+Card Interaction and Layout Enhancements:
+
+Ensure Cards are Draggable:
+
+Check that the cards are draggable and that their drag-and-drop functionality works smoothly.
+
+Use the appropriate HTML5 drag-and-drop API or CSS (such as cursor: pointer; for clickable cards) to make the cards interactive.
+
+Provide visual feedback (like a shadow or change in appearance) when hovering over a card to indicate it’s draggable.
+
+Adjust Card Layout for Visibility:
+
+For the bottom pile and hand cards, ensure that they are positioned below the player’s screen and are not overlapped by any other UI elements.
+
+Adjust the z-index of the cards so they are on top of any other non-interactive elements (e.g., buttons or text boxes).

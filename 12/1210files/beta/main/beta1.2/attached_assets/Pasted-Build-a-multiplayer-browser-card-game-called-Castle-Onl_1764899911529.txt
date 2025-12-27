@@ -1,0 +1,91 @@
+Build a multiplayer browser card game called “Castle Online” with a table-style layout. Create a Node.js WebSocket backend where players can create or join a room using a 5-character room ID, and the server manages rooms, connected players, a shuffled 52-card deck, dealing 5 cards to each player, tracking how many cards each player has left, and broadcasting all game state changes. Create a separate HTML/CSS/JS frontend (for Netlify deployment) that displays a table-like interface: at the bottom show my own cards face-up, and at the top or sides show other players as boxes that display only their name and how many cards they have left (not their actual cards). Include a “Create Room” and “Join Room” menu, then show the table UI after connecting. Add a “Start Game” button visible only to the host. Organize the project into backend/ (Node WebSocket server) and frontend/ (index.html, style.css, script.js). Include comments explaining how to run the backend in Replit, how to set the WebSocket URL in script.js, and how to deploy the frontend on Netlify.
+
+
+
+Build a multiplayer browser card game called “Castle Online” that implements the Castle (Palace) shedding card game rules for 2–5 players. Use a Node.js WebSocket backend and HTML/CSS/JS frontend.
+Backend Requirements:
+Players can create or join a room with a 5-character room ID.
+
+
+Maintain a lobby: list all available rooms and how many players are in each.
+
+
+Broadcast lobby updates when rooms are created, joined, or left.
+
+
+Manage connected players, shuffled decks (1 deck for 2 players, 2 decks for 3–5 players), and deal cards: 3 face-down, 3 face-up, 3 in hand.
+
+
+Implement Castle rules:
+
+
+Swap hand and face-up cards before starting.
+
+
+Player with lowest card in hand starts.
+
+
+Players play equal or higher cards, clockwise turns.
+
+
+Special cards: 2s reset pile, 10s clear pile, four of a kind clears pile, 3s can be played on Aces.
+
+
+Multiple cards of same rank can be played at once.
+
+
+Pick up pile if unable to play.
+
+
+Draw up to 3 cards after playing, if available.
+
+
+After draw pile is empty, play face-up then face-down cards.
+
+
+First to discard all cards wins.
+
+
+Track current turn, enforce valid moves, and broadcast game state to all clients.
+
+
+Implement a chat system: players can send messages to everyone in the same room; broadcast chat messages to room.
+
+
+Frontend Requirements (HTML/CSS/JS for Netlify):
+Lobby screen showing available rooms with codes and number of players; players can click to join or create a room.
+
+
+Table-style game layout:
+
+
+Player’s hand at bottom, face-up, draggable.
+
+
+Other players at top/sides showing name and remaining card count.
+
+
+Central discard pile area.
+
+
+Start Game button visible only to host.
+
+
+Chat box showing messages from room participants.
+
+
+Enforce turn order, valid moves, and special card effects.
+
+
+Update UI dynamically with game state and chat messages.
+
+
+Project structure:
+backend/ — Node WebSocket server.
+
+
+frontend/ — index.html, style.css, script.js.
+
+
+Include comments explaining how to run backend on Replit, set WebSocket URL, and deploy frontend to Netlify.
+

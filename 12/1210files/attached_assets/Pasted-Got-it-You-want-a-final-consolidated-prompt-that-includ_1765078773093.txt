@@ -1,0 +1,52 @@
+Got it. You want a final, consolidated prompt that includes:
+
+Circular Player Seating around the table.
+
+The Flickering Card Fix.
+
+A specific fix for the Duplicate Button for selecting cards.
+
+I will combine all these into the final, integrated development prompt.
+
+💻 Final Development Prompt: Ultimate Cinematic Polish & Fixes
+This prompt is the complete guide for the professional implementation of the Castle Online UI, ensuring all visual requirements, dynamic interactions, and critical bug fixes are met.
+
+1. 🎯 Dynamic Player Positioning & Circular Seating
+Task: Position players in an accurate circular layout around the game table and apply cinematic styling to all informational text.
+
+Circular Seating (CSS): Implement logic to position opponent indicator boxes at calculated points around the perimeter of the centered round table container (e.g., top-left, top-center, top-right, left side, right side) based on the number of players (2–5). This creates the immersive round-table experience.
+
+Turn Indicator: The active player's box must have a strong, pulsing green glow or ring to signal whose turn it is.
+
+Label Styling: Stylize all pile labels ("Face-Down (3)," "Your Hand") by applying a subtle shadow/glow effect to the text and placing it within a small, sleek, rounded chip with a thin, glowing border for a digital UI element look.
+
+2. 🐞 Critical Bug Fix: Card Flickering
+Task: Guarantee smooth interaction by eliminating the visual flickering that occurs when selecting or interacting with cards.
+
+Granular DOM Updates (JavaScript): The card selection logic must only update the CSS class (e.g., .selected) of the specific card element. Do not re-render the entire hand container from scratch, which causes the flicker.
+
+CSS Performance: Verify all card animations, hover effects, and selection transitions use the transform property for efficient rendering, and include the CSS properties transition: transform 0.2s ease-out, box-shadow 0.2s ease-out; and will-change: transform; on the .card class.
+
+3. 🃏 Enhanced Card & Interaction Logic
+Task: Finalize realistic card rendering, dynamic hand behavior, and button cleanup.
+
+Card Rendering: Apply complex, multi-layered box-shadow to all cards for thickness and elevation. Use subtle CSS gradients on face-up cards for surface texture. The back-of-card must use a rich color and a subtle pattern.
+
+Button Cleanup (Duplicate Removal): Remove any duplicate or redundant "Select All" buttons. Keep only one, clearly styled button (e.g., the green one) dedicated to selecting all cards of the same rank from the hand.
+
+Dynamic Hand Interaction:
+
+The hand must be slightly grouped/overlapped when inactive.
+
+On hover/focus, cards must smoothly and rapidly fan out using CSS transitions.
+
+Selected cards must visually lift out of the hand into a distinct staging area above the hand.
+
+Action Button Logic: The "Play Selected Cards" button must be bright green and active only for valid, staged moves (grayed out otherwise).
+
+4. ⚡️ Special Card Visual Effects
+Task: Implement high-impact visual feedback for game-changing actions.
+
+Power Card 7: When played, the card must flash, and a subtle ripple effect must radiate outwards from the discard pile.
+
+Pile Clear (10 / Four of a Kind): The discard pile must animate to clear dramatically (e.g., cards quickly gather, shrink, and vanish in a swift, particle-like effect).

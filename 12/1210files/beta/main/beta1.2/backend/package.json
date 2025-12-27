@@ -1,0 +1,24 @@
+{
+  "name": "castle-online-backend",
+  "version": "1.0.0",
+  "description": "WebSocket game server for Castle Online multiplayer card game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "websocket",
+    "card-game",
+    "multiplayer",
+    "game-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

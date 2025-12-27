@@ -1,0 +1,32 @@
+🎨 Visual Enhancement Plan: Player Pile Labels
+The goal is to style the text labels to match the aesthetic of your game title ("Castle Online") and the glowing elements.
+
+Aura/Glow Effect: Apply a subtle, soft glow or shadow to the text itself, using the same accent color (cyan or light green) as your UI elements.
+
+Font Treatment: Use a bolder, modern, or slightly futuristic font (if available) to give the text more visual weight.
+
+Capsule/Chip Background: Place the label text inside a very small, transparent pill-shaped container or chip with a thin glowing border. This makes the label look like a sleek digital display element rather than just plain text.
+
+Integration: Position these styled labels precisely above or slightly to the side of their respective card groups, removing the harsh dividing lines.
+
+💻 Final Prompt Update: Label Styling Integration
+I will update the prompt section concerning text styling to include these specific requirements for the pile labels.
+
+3. Dynamic Player Positioning & Text Styling (UPDATED FOCUS)
+Task: Position players in a circular layout and apply cinematic styling to all informational text, especially the pile labels.
+
+Circular Seating (CSS): Implement logic to position opponent indicator boxes at calculated points around the perimeter of the centered round table container (e.g., top-left, top-center, top-right, left side, right side) based on the number of players.
+
+Pile Label Styling (NEW): Stylize the "Face-Down (3)," "Face-Up (3)," and "Your Hand" labels to match the cinematic aesthetic:
+
+Text Glow: Apply a subtle shadow/glow effect to the text itself (e.g., cyan or light green).
+
+Container Chip: Encapsulate the text within a small, sleek, rounded chip or capsule with a thin, glowing border (or a slight transparent dark background) to make it look like a floating digital UI element.
+
+Turn Indicator Styling: The active player's name box must have a strong, pulsing green glow.
+
+Card Count Styling: In the player boxes, replace plain "H: U: D:" text with sleek, compact visual indicators using small icons (🖐️, ⬆️, ⬇️) and bold text inside a small, dark capsule or chip with a subtle glow.
+
+Game State Text: Display critical numbers (Deck count, Cards in Discard) in a unique, bold, high-contrast font (e.g., cyan or lime green) to mimic a digital display on the table surface.
+
+Instructional Text: Apply the gradient or glowing text effect (similar to the game title) to high-level instructions (e.g., "Select Your Bottom Pile Cards") to ensure they stand out visually.
